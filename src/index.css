@@ -1,0 +1,146 @@
+:root {
+  --bg: #08050e;
+  --bg-deep: #050309;
+  --panel: rgba(12, 8, 20, 0.84);
+
+  --text: #efe6f0;
+  --text-strong: #f6eef7;
+  --heading: #f2e9f4;
+  --body: #c1b6d0;
+  --muted: #a99dbb;
+  --muted-2: #9b8fae;
+  --muted-3: #8d81a0;
+  --dim: #6f6485;
+  --dim-2: #5f5677;
+
+  --accent: #ff3b53;
+  --accent-soft: #ff6b7d;
+  --accent-bright: #ffb3bd;
+  --accent-glow: rgba(255, 59, 83, 0.7);
+  --accent-wash: rgba(255, 59, 83, 0.13);
+
+  --line: rgba(233, 220, 240, 0.14);
+  --line-soft: rgba(233, 220, 240, 0.1);
+  --line-strong: rgba(233, 220, 240, 0.28);
+
+  --sans: 'Barlow', system-ui, sans-serif;
+  --display: 'Chakra Petch', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent-soft);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent-bright);
+}
+
+input,
+textarea {
+  font-family: var(--sans);
+}
+
+::selection {
+  background: rgba(255, 59, 83, 0.35);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 3px;
+}
+
+@keyframes ybDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-30px, 8px, 0);
+  }
+}
+@keyframes ybBeacon {
+  0%,
+  44% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 1;
+  }
+  56%,
+  100% {
+    opacity: 0.15;
+  }
+}
+@keyframes ybFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes ybStagger {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes ybCut {
+  0% {
+    opacity: 0;
+  }
+  18% {
+    opacity: 1;
+  }
+  82% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes ybSweep {
+  0% {
+    transform: translateY(-120%);
+  }
+  100% {
+    transform: translateY(120%);
+  }
+}
+@keyframes ybSnap {
+  0% {
+    opacity: 0;
+    transform: scale(1.012);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.18s !important;
+    animation-delay: 0s !important;
+  }
+  [data-yb-sweep] {
+    display: none !important;
+  }
+}
