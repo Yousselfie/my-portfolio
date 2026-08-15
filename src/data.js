@@ -58,6 +58,21 @@ export const SECTIONS = {
           },
         ],
       },
+      {
+        name: "ONNX PCB Detection API",
+        line: "A production-style deployment pipeline that serves the fine-tuned YOLO26 PCB component detector as a REST API.",
+        tags: ["ONNX", "Python", "Docker", "FastAPI", "GitHub Actions"],
+        problem:
+          "Training a model is only half the job. In order for my PCB Component Detector to be useful, it needs to be served.",
+        approach:
+          "In this project, I wrap my previously fine-tuned YOLO26n PCB Component Detector in a deployable, containerized HTTP API that any client can POST an image to and receive detections, with automatic build-and-test on every change.",
+        links: [
+          {
+            label: "Repository",
+            href: "https://github.com/Yousselfie/onnx-pcb-detector-api/",
+          },
+        ],
+      },
     ],
   },
   web: {
